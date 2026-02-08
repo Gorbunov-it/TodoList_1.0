@@ -1,5 +1,6 @@
 const date1 = new Date(2025, 6, 18, 10, 24);
 const date2 = new Date(2025, 6, 19, 14, 47);
+const date3 = new Date(2026, 6, 16, 12, 27);
 
 const todos = [
   {
@@ -22,9 +23,9 @@ const todos = [
     title: "Вывести список задач",
     desc: "Список запланированных дел",
     image: "",
-    done: true,
-    createdAt: date2.toLocaleString(),
-    key: date2.getTime(),
+    done: false,
+    createdAt: date3.toLocaleString(),
+    key: date3.getTime(),
   },
 ];
 
